@@ -7,6 +7,7 @@
 - Datalad download documentation
 - Ethics + data usage agreement
 - DATS model validator with required fields
+- Mechanism for feedback
 
 ## Add the restricted access datasets 
 - Prevent-AD
