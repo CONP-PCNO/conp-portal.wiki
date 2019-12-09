@@ -1,0 +1,25 @@
+# High level roadmap
+
+## Release first version of the portal
+- Icons 
+- Datasets documentation is clean
+- Fix download bugs if there are any
+- Datalad download documentation
+- Ethics + data usage agreement
+- DATS model validator with required fields
+
+## Add the restricted access datasets 
+- Prevent-AD
+- BrainCode datasets
+- Requires login with institutional API ORCID
+
+## Dataset upload mechanism
+- crawling Zenodo datasets works
+- good documentation on how to upload a dataset
+
+## DATS Model GUI
+- intelligent GUI for creating DATS
+
+## FRDR link:
+- capacity to link to an FRDR datasets
+- capacity to add documentation to a dataset
