@@ -4,6 +4,7 @@
 - Icons 
 - Datasets documentation is clean
 - Fix download bugs if there are any
+- Fix interface bugs (https://github.com/CONP-PCNO/conp-portal/issues/126)
 - Datalad download documentation
 - Ethics + data usage agreement
 - DATS model validator with required fields
