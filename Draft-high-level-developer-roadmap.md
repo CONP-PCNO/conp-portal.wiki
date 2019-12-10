@@ -1,7 +1,7 @@
 # Draft high level developer roadmap
 
 ## Release first version of the portal
-- Icons 
+- Icons (https://github.com/CONP-PCNO/conp-dataset/issues/116)
 - Datasets documentation is clean
 - Fix download bugs if there are any
 - Fix interface bugs (https://github.com/CONP-PCNO/conp-portal/issues/126)
