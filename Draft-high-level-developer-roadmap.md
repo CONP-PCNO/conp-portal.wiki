@@ -16,11 +16,11 @@
 - Requires login with institutional API ORCID
 
 ## Dataset upload mechanism
-- crawling Zenodo datasets works
+- Test Zenodo crawler
 - good documentation on how to upload a dataset
 
 ## DATS Model GUI
-- intelligent GUI for creating DATS
+- GUI for creating DATS
 
 ## FRDR link:
 - capacity to link to an FRDR datasets
