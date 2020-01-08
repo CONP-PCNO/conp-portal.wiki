@@ -1,5 +1,3 @@
-# Data download mechanism from CONP portal
-
 This draft specifies a data download mechanism from the CONP portal. This mechanism would be an alternate to using the DataLad client in situations where it cannot be easily used. 
 
 ## Proposed download workflow
