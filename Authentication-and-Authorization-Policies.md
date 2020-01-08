@@ -1,5 +1,3 @@
-# Authentication and Authorization Policies
-
 This draft is a proposal to define Authentication and Authorization (AA)
 policies for CONP datasets. It is proposed to define the
 authorization and authentication mechanisms used by each particular dataset
