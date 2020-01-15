@@ -19,9 +19,14 @@
 - Test Zenodo crawler
 - good documentation on how to upload a dataset
 
-## DATS Model GUI
-- GUI for creating DATS
+## DATS 
+- Implement a GUI for creating DATS models
+- Add authentication policies (see https://github.com/CONP-PCNO/conp-portal/wiki/Authentication-and-Authorization-Policies)
 
 ## FRDR link
 - capacity to link to an FRDR datasets
 - capacity to add documentation to a dataset
+
+## Next portal releases
+- Use Nexus as search engine (feasibility to be discussed)
+- Implement direct data download through portal (see https://github.com/CONP-PCNO/conp-portal/wiki/Data-download-mechanism-from-CONP-portal)
