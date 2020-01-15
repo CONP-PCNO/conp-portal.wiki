@@ -24,7 +24,7 @@ Technical notes:
 7. If storage space is available, the portal could cache some files on the server and serve them directly
 
 ## Next actions
-- [x] Get feedback from CONP developers. Discussed at the Jan 15 meeting.
+- [x] Get feedback from CONP developers. Discussed at the Jan 15 meeting. Added technical notes following that meeting.
 - [ ] Get feedback from DataLad developers
 - [ ] Get feedback and approval from TSC
 In case these challenges cannot be overcome, 
