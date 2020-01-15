@@ -14,10 +14,14 @@ This workflow has the following desirable properties compared to a centralized s
 3. No need to store user credentials in the portal
 4. Possibility to track downloads in the portal
 
-The following challenges were identified:
-1. We should make sure that the URLs associated with the data files use a protocol that can be accessible by a browser. It is proposed to agree on a list of protocols (e.g., http, ftp, grid FTP, s3) that the dataset can use, and to specify the list of protocols used in the DATS model.
-2. Cross domain data access might be tricky from the browser.
-In case these challenges cannot be addressed, a thick client could be developed to enable data download from the user's workstation, similar to the HCP downloader.
+Technical notes:
+1. Downloading multiple files from the browser requires the use of web-workers.
+2. Cross domain data access requires that the data server authorizes cross-domain queries. This will have to be configured in data providers. 
+3. We should make sure that the URLs associated with the data files use a protocol that can be accessible by a browser. It is proposed to agree on a list of protocols (e.g., http, ftp, grid FTP, s3) that the dataset can use, and to specify the list of protocols used in the DATS model.
+4. The user should be warned about the size of the dataset when it's too big. Size can be obtained from the DATS model.
+5. The browser should group files in an archive when there are many
+6. User should be able to select/download only a subset of the files
+7. If storage space is available, the portal could cache some files on the server and serve them directly
 
 ## Next actions
 - [ ] Get feedback from CONP developers
