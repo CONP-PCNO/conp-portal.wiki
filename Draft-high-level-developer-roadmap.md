@@ -22,6 +22,6 @@
 ## DATS Model GUI
 - GUI for creating DATS
 
-## FRDR link:
+## FRDR link
 - capacity to link to an FRDR datasets
 - capacity to add documentation to a dataset
