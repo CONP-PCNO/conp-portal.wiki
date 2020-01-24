@@ -1,8 +1,8 @@
 # CONP portal documentation
 
-Open neuroscience is a collective effort that requires extensive coordination between multiple organizations and across geographical boundaries to promote important discoveries and protect data value. The CONP Portal provides infrastructure that allows interoperability of neuroscience datasets across data modalities, timescales, and experimental models. In addition to dissemination and aggregation of research objects, the CONP Portal enhance and extend the data management lifecycle by providing access to analytical tools and pipelines, and interactive environments for scholarly communication and collaboration. 
+Open neuroscience is a collective effort that requires extensive coordination between multiple organizations and across geographical boundaries to promote important discoveries and protect data value. The CONP Portal provides infrastructure that allows interoperability of neuroscience datasets across data modalities, timescales, and experimental models. In addition to dissemination and aggregation of research objects, the CONP Portal enhances and extends the data management lifecycle by providing access to analytical tools and pipelines, and interactive environments for scholarly communication and collaboration. 
 
-On the left side of the screen menu items devide the portal content by functionnalities:
+On the left side of the screen menu items divide the portal content by functionality:
 
 * [Dashboard](#Dashboard)
 * [Data](#Data)
