@@ -22,6 +22,7 @@ Technical notes:
 5. The browser should group files in an archive when there are many
 6. User should be able to select/download only a subset of the files
 7. If storage space is available, the portal could cache some files on the server and serve them directly
+8. Downloader could send a download confirmation and summary to the portal for tracking purposes
 
 ## Next actions
 - [x] Get feedback from CONP developers. Discussed at the Jan 15 meeting. Added technical notes following that meeting.
