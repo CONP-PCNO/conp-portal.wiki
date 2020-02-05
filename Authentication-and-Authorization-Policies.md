@@ -33,7 +33,7 @@ protocol is used will be specified in the DATS model.
 ## Next Actions
 
 - [x] Get the developers' and TSC's feedback and approval on this document (discussed during Feb 3rd meeting, document updated accordingly)
-- [ ] Check if institutional sign-in to ORCID allows a platform to retrieve the user's institution
+- [x] Checked if institutional sign-in to ORCID allows a platform to retrieve the user's institution (people at ORCID said it's possible)
 - [ ] Get the steering committee's feedback and approval on this document
 - [ ] Extend the DATS model to describe the final policies, update the DATS validator accordingly
 - [ ] Specify the AA policies in each dataset
