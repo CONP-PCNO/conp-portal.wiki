@@ -29,4 +29,4 @@ Technical notes:
 - [x] Get feedback from DataLad developers. Suggestion: look how OpenNeuro does it:
   - https://github.com/OpenNeuroOrg/openneuro/blob/eff90d7e7fd61b858d43d8f2c73918eff0a32ac4/packages/openneuro-app/src/scripts/datalad/download/download-dataset.jsx
   - https://github.com/OpenNeuroOrg/openneuro/blob/db32c348b991aa3b4e98c88bb51d5c9ffc084019/packages/openneuro-app/src/scripts/datalad/download/download-sw.js#L59:30
-- [ ] Get feedback and approval from TSC
+- [x] Get feedback and approval from TSC (discussed at Feb 3rd, 2020 meeting)
