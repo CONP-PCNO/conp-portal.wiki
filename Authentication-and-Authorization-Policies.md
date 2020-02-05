@@ -1,6 +1,6 @@
-This draft is a proposal to define Authentication and Authorization (AA)
+This is a proposal to define Authentication and Authorization (AA)
 policies for CONP datasets. It is proposed to define the
-authorization and authentication mechanisms used by each particular dataset
+authorization and authentication mechanisms used by each dataset
 in the DATS document describing the metadata of the dataset. Harmonization of these policies 
 across storage platforms and datasets will be sought but not enforced.
 
