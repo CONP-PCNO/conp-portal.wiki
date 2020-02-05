@@ -7,7 +7,7 @@ across storage platforms and datasets will be sought but not enforced.
 ## Authorization
 
 One of the following three types of authorization policies must be
-specified in the DATS model of the dataset:
+adopted by the dataset owner, and documented in the DATS model:
 
 1. **Public dataset**: no authorization is required
 2. Dataset under **Registered Access**: authorization from CONP is required. The authorization policy should be 
