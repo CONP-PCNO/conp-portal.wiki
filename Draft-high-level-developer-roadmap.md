@@ -15,6 +15,10 @@
 - BrainCode datasets
 - Requires login with institutional API ORCID
 
+## Add the capacity of having sub-datasets
+- we have a use case with the derived data from big brain reconstructed ... 
+- portal should show "derived datasets" (ie subdataset): Only the first level (and then recursive) or linking to external page
+
 ## Dataset upload mechanism
 - Test Zenodo crawler
 - good documentation on how to upload a dataset
