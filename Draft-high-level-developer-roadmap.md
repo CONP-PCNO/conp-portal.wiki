@@ -17,7 +17,8 @@
 
 ## Add the capacity of having sub-datasets
 - we have a use case with the derived data from big brain reconstructed ... 
-- portal should show "derived datasets" (ie subdataset): Only the first level (and then recursive) or linking to external page
+- portal should show "derived datasets" (ie subdataset): Only the first level (and then recursive) or linking to external page.
+- DATS model should specify that there is one or more dataset (should be possible since DATS schema can contain DATS schema)
 
 ## Dataset upload mechanism
 - Test Zenodo crawler
