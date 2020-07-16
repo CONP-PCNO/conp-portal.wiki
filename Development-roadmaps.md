@@ -1,12 +1,14 @@
 # Development Roadmaps Projects
 
-Github project with the overall roadmap for the portal: https://github.com/CONP-PCNO/conp-portal/projects/2
+The following Github projects summarizes the roadmap for the portal, dataset and documentation developments:
 
-Github project with the Summer 2020 roadmap (deliverable organized by months): https://github.com/CONP-PCNO/conp-portal/projects/3
+* Github project with the overall roadmap for the portal: https://github.com/CONP-PCNO/conp-portal/projects/2
+
+* Github project with the Summer 2020 roadmap (deliverable organized by months): https://github.com/CONP-PCNO/conp-portal/projects/3
 
 # Development Tracking Projects
 
-The following projects includes a summary of all the issues created in the mentioned repository.
+The following Github projects includes a summary of all the issues created in the mentioned repository:
 
 * Github project with the Data Portal Developments (for https://github.com/CONP-PCNO/conp-portal): https://github.com/CONP-PCNO/conp-portal/projects/1
 
