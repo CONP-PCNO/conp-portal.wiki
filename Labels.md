@@ -98,17 +98,8 @@ Color: `#f9d0c4`
 
 Uses Fibonacci sequence to estimate complexity of ticket or request.
 
-Eight labels: 1, 2, 3, 5, 8, 13, 21, 40
-Example: e1, e2, e3, e5, e8
-Example: w1, w2, w3, w5, w8
-Example: xz1, x2, x3, x5, x8, x13, x21, x40
+Eight labels: 1, 2, 3, 5, 8, 13, 21, 40  
+Example: x1, x2, x3, x5, x8, x13, x21, x40
 
 Suggested Label Color: `#635c8d`
 
-
-## Other Articles
-
-- https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63
-- https://github.com/marketplace/actions/label-sync-action
-- https://github.com/cornelius/beautiful-labels
-- https://docs.carpentries.org/resources/curriculum/issue-labels.html
